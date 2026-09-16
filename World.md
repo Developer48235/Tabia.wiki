@@ -9,3 +9,4 @@ _Not yet written._
 ## Pages
 
 - [Naming](World-Naming) — naming rules and guide for the setting
+- [Cosmology](World-Cosmology) — the Moon, sky, and cosmos
