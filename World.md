@@ -10,3 +10,4 @@ _Not yet written._
 
 - [Naming](World-Naming) — naming rules and guide for the setting
 - [Cosmology](World-Cosmology) — the Moon, sky, and cosmos
+- [Metaphysics, Creation & Religion](World-Metaphysics) — the creation of mortals, the Dark Pantheon, and foreign gods
