@@ -6,4 +6,4 @@ Kingdoms, guilds, religions, military orders, and other organizations with agend
 
 ## Pages
 
-- _(none yet)_
+- [Religion](Factions-Religion) — the population's relationship to religion and cultists
