@@ -8,4 +8,4 @@ _Not yet written._
 
 ## Pages
 
-- _(none yet)_
+- [Naming](World-Naming) — naming rules and guide for the setting
