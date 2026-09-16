@@ -9,13 +9,13 @@ It's written in plain Markdown with relative links, so it works two ways:
 
 ## Contents
 
-| Section | What lives there |
+| Chapter | What lives there |
 |---|---|
-| [World](World) | The pitch: tone, cosmology, calendar, core conceits of the setting |
-| [Geography](Geography) | Continents, regions, cities, dungeons, landmarks |
+| [World](World) | The pitch: tone, cosmology, calendar, naming, and metaphysics of the setting |
+| [Geography](Geography) | Continents, regions, cities, oceans, and landmarks |
 | [History](History) | Timeline and major historical events |
-| [Factions](Factions) | Kingdoms, guilds, religions, orders, and other organizations |
-| [Cultures](Cultures) | Peoples, races, languages, customs |
+| [Factions](Factions) | Kingdoms, guilds, religion, orders, and other organizations |
+| [Cultures](Cultures) | Ancestries, society, and languages |
 | [People](People) | NPCs |
 | [Bestiary](Bestiary) | Monsters and creatures unique to the setting |
 | [Items](Items) | Artifacts and notable magic items |
@@ -24,6 +24,5 @@ It's written in plain Markdown with relative links, so it works two ways:
 
 ## Conventions
 
-- **Links** — use standard relative Markdown links (`[Name](../Folder/Page.md)`), not `[[wikilinks]]`. Obsidian renders both; GitHub only renders the former.
-- **New pages** — add a `.md` file in the relevant folder and link it from that folder's `README.md` index.
-- **One topic per page.** A city gets its own file; a one-line landmark can live as a subsection until it earns its own page.
+- **Links** — use standard relative Markdown links (`[Name](./Chapter.md)`), not `[[wikilinks]]`. Obsidian renders both; GitHub only renders the former.
+- **Structure** — one chapter file per topic area, plus this index. New material goes in as a new section (`##`) within the relevant chapter, not a new file — unless a topic grows large enough to need its own chapter.

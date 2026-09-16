@@ -4,6 +4,4 @@
 
 Artifacts and notable magic items, and their history.
 
-## Pages
-
 - _(none yet)_

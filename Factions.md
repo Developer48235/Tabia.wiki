@@ -10,8 +10,10 @@ Kingdoms, guilds, religions, military orders, and other organizations with agend
 - **Empire** — want to reunite the Empire.
 - **Shadow** — seekers of mystical secrets.
 - **Enclave** — rebels against authoritarians.
-- **Cult of the Dragon** (see also [Dragons](Bestiary-Dragons)) — have evil plans for Dragons.
+- **Cult of the Dragon** (see also [Bestiary](Bestiary)) — have evil plans for Dragons.
 
-## Pages
+## Religion
 
-- [Religion](Factions-Religion) — the population's relationship to religion and cultists
+See also: [World](World) — Metaphysics, Creation & Religion.
+
+The population is largely irreligious. For them, cultists are associated with dark magical power.
