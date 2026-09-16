@@ -11,15 +11,15 @@ It's written in plain Markdown with relative links, so it works two ways:
 
 | Section | What lives there |
 |---|---|
-| [World](./World/README.md) | The pitch: tone, cosmology, calendar, core conceits of the setting |
-| [Geography](./Geography/README.md) | Continents, regions, cities, dungeons, landmarks |
-| [History](./History/README.md) | Timeline and major historical events |
-| [Factions](./Factions/README.md) | Kingdoms, guilds, religions, orders, and other organizations |
-| [Cultures](./Cultures/README.md) | Peoples, races, languages, customs |
-| [People](./People/README.md) | NPCs |
-| [Bestiary](./Bestiary/README.md) | Monsters and creatures unique to the setting |
-| [Items](./Items/README.md) | Artifacts and notable magic items |
-| [Session Log](./Session-Log/README.md) | Recaps of actual play sessions |
+| [World](World) | The pitch: tone, cosmology, calendar, core conceits of the setting |
+| [Geography](Geography) | Continents, regions, cities, dungeons, landmarks |
+| [History](History) | Timeline and major historical events |
+| [Factions](Factions) | Kingdoms, guilds, religions, orders, and other organizations |
+| [Cultures](Cultures) | Peoples, races, languages, customs |
+| [People](People) | NPCs |
+| [Bestiary](Bestiary) | Monsters and creatures unique to the setting |
+| [Items](Items) | Artifacts and notable magic items |
+| [Session Log](Session-Log) | Recaps of actual play sessions |
 | [Maps](./Maps/) | Map images |
 
 ## Conventions

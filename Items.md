@@ -1,6 +1,6 @@
 # Items
 
-[← Back to Tabia home](../README.md)
+[← Back to Tabia home](Home)
 
 Artifacts and notable magic items, and their history.
 

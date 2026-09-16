@@ -1,6 +1,6 @@
 # Cities
 
-[← Back to Geography](./README.md)
+[← Back to Geography](Geography)
 
 Cities function as **commanderies** — administrative divisions defined by their capacity to withstand a siege.
 

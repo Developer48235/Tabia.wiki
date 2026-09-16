@@ -1,6 +1,6 @@
 # Cultures
 
-[← Back to Tabia home](../README.md)
+[← Back to Tabia home](Home)
 
 Peoples, races, languages, and customs of Tabia.
 
