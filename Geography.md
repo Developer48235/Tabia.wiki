@@ -7,3 +7,4 @@ Continents, regions, cities, dungeons, and landmarks. One page per place once it
 ## Pages
 
 - [Cities](Geography-Cities) — major commanderies and minor settlements
+- [The Ocean](Geography-Ocean) — the boundless void, and how the imperial court views it
