@@ -16,6 +16,7 @@ It's written in plain Markdown with relative links, so it works two ways:
 | [History](History) | Timeline and major historical events |
 | [Factions](Factions) | Kingdoms, guilds, religion, orders, and other organizations |
 | [Cultures](Cultures) | Ancestries, society, and languages |
+| [Party](Party) | The player characters, their composition, and their history |
 | [People](People) | NPCs |
 | [Bestiary](Bestiary) | Monsters and creatures unique to the setting |
 | [Items](Items) | Artifacts and notable magic items |
