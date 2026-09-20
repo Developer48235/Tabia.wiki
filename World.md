@@ -38,7 +38,7 @@ Orbits at half the distance, so appears twice as large.
 
 ## Metaphysics, Creation & Religion
 
-See also: [Bestiary](Bestiary) for the Dragons, [Factions](Factions) for Religion.
+See also: [Bestiary](Bestiary) for the Dragons, [Factions](Factions) for Religion, [Metaphysics](Metaphysics) for the glossary of metaphysical concepts.
 
 ### Creation of Mortals
 
